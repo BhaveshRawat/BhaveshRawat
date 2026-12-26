@@ -111,16 +111,26 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
        alt="AWS Certified Cloud Practitioner"/>
 </a>
 &nbsp;&nbsp;&nbsp;
+
 <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f">
   <img src="./aws-developer-associate.png"
        width="170"
        alt="AWS Certified Developer Associate"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/107809ff2fd14f518d7b42caf0dd2f62">
+  <img src="./aws-devops-engineer-professional.png"
+       width="170"
+       alt="AWS Certified DevOps Engineer Professional"/>
 </a>
 
 <p>
   <b>AWS Certified Cloud Practitioner</b>
   &nbsp; | &nbsp;
   <b>AWS Certified Developer – Associate</b>
+  &nbsp; | &nbsp;
+  <b>AWS Certified DevOps Engineer – Professional</b>
 </p>
 
 <sub>Click a badge to verify the certification.</sub>
