@@ -101,9 +101,31 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
 
 ## `$ certifications`
 
+<div align="center">
+
 ### ☁️ Amazon Web Services (AWS)
-- [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/b85b99fc6f88493a90f91446d64280cf)
-- [AWS Certified Developer – Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f)
+
+<a href="[YOUR_CLOUD_PRACTITIONER_PUBLIC_URL](https://cp.certmetrics.com/amazon/en/public/verify/credential/b85b99fc6f88493a90f91446d64280cf)">
+  <img src="./assets/aws-cloud-practitioner.png"
+       width="170"
+       alt="AWS Certified Cloud Practitioner"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="[YOUR_DEVELOPER_ASSOCIATE_PUBLIC_URL](https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f)">
+  <img src="./assets/aws-developer-associate.png"
+       width="170"
+       alt="AWS Certified Developer Associate"/>
+</a>
+
+<p>
+  <b>AWS Certified Cloud Practitioner</b>
+  &nbsp; | &nbsp;
+  <b>AWS Certified Developer – Associate</b>
+</p>
+
+<sub>Click a badge to verify the certification.</sub>
+
+</div>
 
 ### 🔷 Microsoft Azure
 - [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-us/BhaveshRawat-7072/D56DC7DDCB6A829A?sharingId=9C83E4C78CC44AEA)
