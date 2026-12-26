@@ -145,16 +145,37 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
 
 ## `$ github --stats`
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BhaveshRawat&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhaveshRawat&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-  <br>
-  <img width="70%" src="https://streak-stats.demolab.com?user=BhaveshRawat&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=BhaveshRawat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+       height="180"
+       alt="GitHub Stats" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhaveshRawat&layout=compact&theme=tokyonight&hide_border=true"
+       height="180"
+       alt="Top Languages" />
+
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BhaveshRawat&bg_color=00000000&color=38BDF8&line=38BDF8&point=64748b&area=true&hide_border=true" alt="Contribution activity graph">
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhaveshRawat&theme=tokyonight&hide_border=true"
+       height="180"
+       alt="GitHub Streak" />
+
 </div>
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BhaveshRawat&theme=tokyo-night&hide_border=true"
+       width="95%"
+       alt="Contribution Graph" />
+
+</div>
+
 
 ---
 
