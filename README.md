@@ -94,8 +94,8 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
 
 > **Project repositories:** Replace these placeholder paths with the actual repository names when available.
 >
-> - [AWS Terraform Infrastructure](https://github.com/BhaveshRawat/YOUR-AWS-REPOSITORY)
-> - [GenZGrove Marketplace](https://github.com/BhaveshRawat/YOUR-GENZGROVE-REPOSITORY)
+> - [AWS Terraform Infrastructure](https://github.com/BhaveshRawat/AWS3TIER_Architecture_Terraform_MASTER)
+> - [GenZGrove Marketplace](https://github.com/BhaveshRawat/Ecommerce_MERN_Website)
 
 ---
 
