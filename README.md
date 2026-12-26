@@ -101,12 +101,14 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
 
 ## `$ certifications`
 
-- **AWS Certified Cloud Practitioner**
-- **AWS Certified Developer – Associate**
-- **Microsoft Certified: Azure Fundamentals (AZ-900)**
-- **Microsoft Certified: Azure Administrator Associate (AZ-104)**
-- **Microsoft Certified: Azure Developer Associate (AZ-204)**
+### ☁️ Amazon Web Services (AWS)
+- [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/b85b99fc6f88493a90f91446d64280cf)
+- [AWS Certified Developer – Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f)
 
+### 🔷 Microsoft Azure
+- [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-us/BhaveshRawat-7072/D56DC7DDCB6A829A?sharingId=9C83E4C78CC44AEA)
+- [Microsoft Certified: Azure Developer Associate (AZ-204)](https://learn.microsoft.com/api/credentials/share/en-us/BhaveshRawat-7072/25B5147D72EE2DFA?sharingId=9C83E4C78CC44AEA)
+- [Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/BhaveshRawat-7072/8A7FB00C87C4BC79?sharingId=9C83E4C78CC44AEA)
 ---
 
 ## `$ github --stats`
