@@ -105,13 +105,13 @@ I work with AWS services, Terraform, Docker, Jenkins, Linux, and CI/CD workflows
 
 ### ☁️ Amazon Web Services (AWS)
 
-<a href="[YOUR_CLOUD_PRACTITIONER_PUBLIC_URL](https://cp.certmetrics.com/amazon/en/public/verify/credential/b85b99fc6f88493a90f91446d64280cf)">
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/b85b99fc6f88493a90f91446d64280cf">
   <img src="./aws-cloud-practitioner.png"
        width="170"
        alt="AWS Certified Cloud Practitioner"/>
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="[YOUR_DEVELOPER_ASSOCIATE_PUBLIC_URL](https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f)">
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/927a5d210e624dca850311c02f5b9d6f">
   <img src="./aws-developer-associate.png"
        width="170"
        alt="AWS Certified Developer Associate"/>
