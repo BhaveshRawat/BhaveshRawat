@@ -2,7 +2,7 @@
 
 # Bhavesh Rawat
 
-### AWS Cloud Engineer · DevOps Enthusiast · Infrastructure as Code
+### AWS Cloud Engineer | DevOps Engineer | Terraform | Kubernetes | CI/CD | Docker | AWS & Azure Certified
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+reliable+cloud+infrastructure;Automating+with+Terraform+%26+CI%2FCD;Learning%2C+building%2C+and+shipping+every+day" alt="Typing SVG" />
 
